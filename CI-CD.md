@@ -1,5 +1,4 @@
 # Usage CI/CD 
-___
 
 Continuous Integration (CI) and Continuous Deployment (CD) are an essential part of ensuring quality for any project. 
 
